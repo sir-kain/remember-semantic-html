@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Test html</title>
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      ul,
+      li {
+        padding: 0;
+        list-style: none;
+      }
+      .container {
+        width: 90%;
+      }
+      .ligne {
+        display: flex;
+        gap: 1rem;
+      }
+
+      .menu {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 30px 0;
+      }
+      .menu2 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .hero {
+        background: #646161;
+        height: 200px;
+        display: flex;
+        justify-content: center;
+        align-items: end;
+        margin-bottom: 3rem;
+      }
+      .border-r {
+        border-right: 2px solid black;
+      }
+      h1 {
+        display: flex;
+        justify-content: center;
+        font-size: 1.5rem;
+      }
+      h1 > span {
+        padding: 0 0.7rem;
+      }
+      .product-parent {
+        border: 1px solid red;
+        display: flex;
+      }
+
+      aside {
+        max-width: 250px;
+      }
+
+      .products {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+      .info {
+        position: absolute;
+        background-color: rgb(196, 37, 37);
+        color: white;
+        padding: 5px;
+      }
+      article {
+        position: relative;
+      }
+
+      .product-title {
+        display: flex;
+        justify-content: space-between;
+        padding: 0 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <!-- header -->
+      <header>
+        <nav>
+          <ul class="ligne">
+            <li>Men's</li>
+            <li>Hones</li>
+            <li>Kid's</li>
+          </ul>
+        </nav>
+        <div class="menu">
+          <a href="/">logo</a>
+          <nav>
+            <ul class="ligne">
+              <li>Men's</li>
+              <li>Women's</li>
+              <li>Kid's</li>
+            </ul>
+          </nav>
+          <nav>
+            <ul class="ligne">
+              <li>icon1</li>
+              <li>icon2</li>
+              <li>icon3</li>
+            </ul>
+          </nav>
+        </div>
+        <div class="menu2">
+          <nav>
+            <ul class="ligne">
+              <li>Men's</li>
+              <li>Women's</li>
+              <li>Kid's</li>
+              <li>Kid's</li>
+              <li>Kid's</li>
+              <li>Kid's</li>
+              <li>Kid's</li>
+            </ul>
+          </nav>
+        </div>
+      </header>
+      <main>
+        <!-- Hero -->
+        <div class="hero">
+          <form action="">
+            <input type="text" />
+            <button>icon</button>
+          </form>
+        </div>
+
+        <!-- liste des produits -->
+
+        <div>
+          <h1>
+            <span class="border-r">PROVELLS</span>
+            <span class="border-r">EXTOOLS</span>
+            <span>STORYS</span>
+          </h1>
+        </div>
+
+        <div class="product-parent">
+          <aside>
+            <h2>lorem</h2>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem
+              minus vero doloremque numquam eum enim, incidunt voluptates aut
+              eaque recusandae, quisquam totam temporibus earum debitis
+              doloribus eveniet accusantium optio ipsa!
+            </p>
+          </aside>
+          <div class="products">
+            <article>
+              <span class="info">Wos</span>
+              <img src="https://placehold.co/250x200" alt="" />
+              <p class="product-title">
+                <span>nom de l'article</span>
+                <i>icon</i>
+              </p>
+            </article>
+            <article>
+              <span class="info">Wos</span>
+              <img src="https://placehold.co/250x200" alt="" />
+              <p class="product-title">
+                <span>nom de l'article</span>
+                <i>icon</i>
+              </p>
+            </article>
+            <article>
+              <span class="info">Wos</span>
+              <img src="https://placehold.co/250x200" alt="" />
+              <p class="product-title">
+                <span>nom de l'article</span>
+                <i>icon</i>
+              </p>
+            </article>
+            <article>
+              <span class="info">Wos</span>
+              <img src="https://placehold.co/250x200" alt="" />
+              <p class="product-title">
+                <span>nom de l'article</span>
+                <i>icon</i>
+              </p>
+            </article>
+            <article>
+              <span class="info">Wos</span>
+              <img src="https://placehold.co/250x200" alt="" />
+              <p class="product-title">
+                <span>nom de l'article</span>
+                <i>icon</i>
+              </p>
+            </article>
+            <article>
+              <span class="info">Wos</span>
+              <img src="https://placehold.co/250x200" alt="" />
+              <p class="product-title">
+                <span>nom de l'article</span>
+                <i>icon</i>
+              </p>
+            </article>
+            <article>
+              <span class="info">Wos</span>
+              <img src="https://placehold.co/250x200" alt="" />
+              <p class="product-title">
+                <span>nom de l'article</span>
+                <i>icon</i>
+              </p>
+            </article>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
